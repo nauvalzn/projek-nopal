@@ -1,0 +1,59 @@
+
+/* Table Styling */
+.table {
+    border-radius: 0.6rem;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.table thead {
+    background: linear-gradient(135deg, #0d6efd, #20c997);
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+    transition: all 0.2s ease-in-out;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f5f9;
+    transform: scale(1.01);
+}
+
+/* Action Buttons */
+.table .btn {
+    border-radius: 0.5rem;
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+}
+
+.table .btn-success {
+    background-color: #198754;
+    border: none;
+}
+
+.table .btn-success:hover {
+    background-color: #157347;
+    transform: translateY(-2px);
+}
+
+.table .btn-outline-danger {
+    border: 1px solid #dc3545;
+    color: #dc3545;
+}
+
+.table .btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Responsive Wrapper */
+.table-responsive {
+    border-radius: 0.6rem;
+    overflow: hidden;
+}
